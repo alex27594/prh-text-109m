@@ -1,0 +1,272 @@
+[
+  {
+    "method": "G",
+    "epoch": 90,
+    "step": 439380,
+    "parameters": 108891648,
+    "path": "G/model.safetensors",
+    "sha256": "b7fea8d3dbdae426899e703e94b9e2494ca8646b61869ed0b928462c2157ead2",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "B",
+    "epoch": 90,
+    "step": 439380,
+    "parameters": 108891648,
+    "path": "B/model.safetensors",
+    "sha256": "3d8eae5a9c3bda0323d1b89220b1c8416befba48a8d3c621ad5bec4f5cc437d3",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "N",
+    "epoch": 90,
+    "step": 439380,
+    "parameters": 108891648,
+    "path": "N/model.safetensors",
+    "sha256": "c9db688869deac60183969db3a5a5135d747e116bb9edddedf4f2bd0db3bf89a",
+    "config_sha256": "81be475d2b2acd4f699a6f674f37d22882454b34211200984d6b11b549b7b4c4"
+  },
+  {
+    "method": "G",
+    "epoch": 1,
+    "step": 4882,
+    "parameters": 108891648,
+    "path": "G/epochs/01/model.safetensors",
+    "sha256": "9b1e2c659df42e21eb24fd59d635a36c30a9b6c745ad6a1331e1fb67b00887ce",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "B",
+    "epoch": 1,
+    "step": 4882,
+    "parameters": 108891648,
+    "path": "B/epochs/01/model.safetensors",
+    "sha256": "fa3159f45644d3668b2df0c829fd8a23645761fff602c024b0c9f90d41d5a895",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "N",
+    "epoch": 1,
+    "step": 4882,
+    "parameters": 108891648,
+    "path": "N/epochs/01/model.safetensors",
+    "sha256": "3bb24ee06d826e8749d20ba4bd0ad92c49a7136513c92d3eca0d1eaf8a97c496",
+    "config_sha256": "81be475d2b2acd4f699a6f674f37d22882454b34211200984d6b11b549b7b4c4"
+  },
+  {
+    "method": "G",
+    "epoch": 2,
+    "step": 9764,
+    "parameters": 108891648,
+    "path": "G/epochs/02/model.safetensors",
+    "sha256": "681d2d28e0853825c5104d367ff880ee331ed3cf0c367e339a115b924ec26b8d",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "B",
+    "epoch": 2,
+    "step": 9764,
+    "parameters": 108891648,
+    "path": "B/epochs/02/model.safetensors",
+    "sha256": "a61cac02e3e195d5b7709debdb0d9a06715892d86c92821c5593247792cb8e33",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "N",
+    "epoch": 2,
+    "step": 9764,
+    "parameters": 108891648,
+    "path": "N/epochs/02/model.safetensors",
+    "sha256": "a3578e52a2c819903ba322e0a90c5709be8ac8fd5ce4a74e15eac8200cd46967",
+    "config_sha256": "81be475d2b2acd4f699a6f674f37d22882454b34211200984d6b11b549b7b4c4"
+  },
+  {
+    "method": "G",
+    "epoch": 3,
+    "step": 14646,
+    "parameters": 108891648,
+    "path": "G/epochs/03/model.safetensors",
+    "sha256": "b4062d5ff8b9de62e83f8eeeab8a38c61b020f7aad72b1500778bfecd899ccb4",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "B",
+    "epoch": 3,
+    "step": 14646,
+    "parameters": 108891648,
+    "path": "B/epochs/03/model.safetensors",
+    "sha256": "4f8ab365d882bdce08e59efddd7ade0a56d54e902b5e007dab1c3686f7d5ba43",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "N",
+    "epoch": 3,
+    "step": 14646,
+    "parameters": 108891648,
+    "path": "N/epochs/03/model.safetensors",
+    "sha256": "d986ff8f471667f79d880851de20a5ebca3b7582d6d01de73ceca30b25f0121c",
+    "config_sha256": "81be475d2b2acd4f699a6f674f37d22882454b34211200984d6b11b549b7b4c4"
+  },
+  {
+    "method": "G",
+    "epoch": 5,
+    "step": 24410,
+    "parameters": 108891648,
+    "path": "G/epochs/05/model.safetensors",
+    "sha256": "667039461896dbe3c4631edba6d6255e00ea2e846b9bca4d68aaaac16a13ee0a",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "B",
+    "epoch": 5,
+    "step": 24410,
+    "parameters": 108891648,
+    "path": "B/epochs/05/model.safetensors",
+    "sha256": "76df380469ce55b21602262be89cc89822e0ee87fa23c6085290e7f5d94c3b26",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "N",
+    "epoch": 5,
+    "step": 24410,
+    "parameters": 108891648,
+    "path": "N/epochs/05/model.safetensors",
+    "sha256": "f6afa44a68a32935d1372f04a81f3c36929f39065b24092c0becfa38cde2369f",
+    "config_sha256": "81be475d2b2acd4f699a6f674f37d22882454b34211200984d6b11b549b7b4c4"
+  },
+  {
+    "method": "G",
+    "epoch": 10,
+    "step": 48820,
+    "parameters": 108891648,
+    "path": "G/epochs/10/model.safetensors",
+    "sha256": "50a155f503a6a3f5a720e7fb122d521d913af2295b2734d198cc1652deebe751",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "B",
+    "epoch": 10,
+    "step": 48820,
+    "parameters": 108891648,
+    "path": "B/epochs/10/model.safetensors",
+    "sha256": "3acfcde77f00724a2e955fcaee2e253e64b40651aa6881ab0fbacd77380a1d44",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "N",
+    "epoch": 10,
+    "step": 48820,
+    "parameters": 108891648,
+    "path": "N/epochs/10/model.safetensors",
+    "sha256": "0d4bee3860100683b2ae3e531ce4b86ce823eadcdb39d2b82095bc34118a2117",
+    "config_sha256": "81be475d2b2acd4f699a6f674f37d22882454b34211200984d6b11b549b7b4c4"
+  },
+  {
+    "method": "G",
+    "epoch": 25,
+    "step": 122050,
+    "parameters": 108891648,
+    "path": "G/epochs/25/model.safetensors",
+    "sha256": "20063b81cf8fc75df23cb1965ec5cdb084c86ce4ad9565ee75814868fbd16f02",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "B",
+    "epoch": 25,
+    "step": 122050,
+    "parameters": 108891648,
+    "path": "B/epochs/25/model.safetensors",
+    "sha256": "3f319a981f24d1998ca1988fb987f29776afdfdc9448e66fdc77a0d1caaf6d16",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "N",
+    "epoch": 25,
+    "step": 122050,
+    "parameters": 108891648,
+    "path": "N/epochs/25/model.safetensors",
+    "sha256": "813810fa86258db428c24d357fdbc265e10bd00bc8c5f47c406e487713cf1ed0",
+    "config_sha256": "81be475d2b2acd4f699a6f674f37d22882454b34211200984d6b11b549b7b4c4"
+  },
+  {
+    "method": "G",
+    "epoch": 50,
+    "step": 244100,
+    "parameters": 108891648,
+    "path": "G/epochs/50/model.safetensors",
+    "sha256": "621108d1e6475b80668300be89d476a638986b768d1b7bcfdb54a8ba34418114",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "B",
+    "epoch": 50,
+    "step": 244100,
+    "parameters": 108891648,
+    "path": "B/epochs/50/model.safetensors",
+    "sha256": "7fd8899b047794a58332016b13153d2daae38e2278d353dc7d7f6ac72e802a98",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "N",
+    "epoch": 50,
+    "step": 244100,
+    "parameters": 108891648,
+    "path": "N/epochs/50/model.safetensors",
+    "sha256": "4026aa87ec92bfc0557c768a7179df9bea4e7575379747e6201b2761bf2e11d0",
+    "config_sha256": "81be475d2b2acd4f699a6f674f37d22882454b34211200984d6b11b549b7b4c4"
+  },
+  {
+    "method": "G",
+    "epoch": 75,
+    "step": 366150,
+    "parameters": 108891648,
+    "path": "G/epochs/75/model.safetensors",
+    "sha256": "23584dde6824c469d02b99330166d1691d679d34c8ab01946fd50a09e12507c6",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "B",
+    "epoch": 75,
+    "step": 366150,
+    "parameters": 108891648,
+    "path": "B/epochs/75/model.safetensors",
+    "sha256": "7f19bf64d048b09cd0ca9a884deec86c0cfcffc6abd136851949f3a8de15af6c",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "N",
+    "epoch": 75,
+    "step": 366150,
+    "parameters": 108891648,
+    "path": "N/epochs/75/model.safetensors",
+    "sha256": "ed164cea654ddccbc4097121bb6dc73f2d60bab5c97ed8782c36c077dc3ee7b0",
+    "config_sha256": "81be475d2b2acd4f699a6f674f37d22882454b34211200984d6b11b549b7b4c4"
+  },
+  {
+    "method": "G",
+    "epoch": 24,
+    "step": 117168,
+    "parameters": 108891648,
+    "path": "G/epochs/24/model.safetensors",
+    "sha256": "fe226a6d5540576969e43d38f57bdb319f177b16136bffbe34fb0bea4d41d90b",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "G",
+    "epoch": 49,
+    "step": 239218,
+    "parameters": 108891648,
+    "path": "G/epochs/49/model.safetensors",
+    "sha256": "aa6165e3b5d394a146ee139834c8b5b0621819cd39c65b024ceb8eaf197f1ddd",
+    "config_sha256": "1254f7366063036c1265dd2988a71f9376734a19bd77fd6683eace9a7e21f90a"
+  },
+  {
+    "method": "N",
+    "epoch": 44,
+    "step": 214808,
+    "parameters": 108891648,
+    "path": "N/epochs/44/model.safetensors",
+    "sha256": "1f78e0f4e3f70e0a720e087c407e5fdc6114d7338d6f7a767745ec445d799ffd",
+    "config_sha256": "81be475d2b2acd4f699a6f674f37d22882454b34211200984d6b11b549b7b4c4"
+  }
+]

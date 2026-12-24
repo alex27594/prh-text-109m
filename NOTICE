@@ -1,0 +1,18 @@
+The contributors release their original code under the MIT License. Adaptations of
+prh-proof retain the MIT notice in LICENSE-upstream.
+
+Reference implementation by Randall Balestriero and Yann LeCun
+https://github.com/galilai-group/prh-proof/tree/5f660895d370083eeecb6a8da86407835cf50ceb
+Paper https://arxiv.org/abs/2610.39302
+
+Training captions from Recap-DataComp-1B by Xianhang Li et al., UCSC-VLAA
+https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B/tree/457c44d98651bcfdfb3cc8695f5e60a0d2705e78
+https://creativecommons.org/licenses/by/4.0/
+The training code samples, tokenizes, crops and masks captions. The text
+encoders were trained from scratch. No corpus text or images are included.
+The dataset license does not establish ownership of third-party material.
+
+The encoder weights and unmodified Google BERT uncased tokenizer are
+licensed under the Apache License, Version 2.0.
+Evaluation assets are obtained separately. See assets.json for sources
+and revisions. The authors of the paper did not produce these weights.

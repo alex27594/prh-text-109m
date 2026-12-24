@@ -1,0 +1,7 @@
+{
+  "source": "nlphuji/flickr30k",
+  "revision": "2b239befc81b6e3f035ce6bd52f5f4d60f5625f7",
+  "path": "flickr/flickr_annotations_30k.csv",
+  "size": 12896305,
+  "sha256": "395990db603ab8bafd5c7ab2746b22058bb1e75b78b3eb56ad755931364ac137"
+}

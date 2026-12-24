@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+assets/
+bert-base-uncased
+models/
+recap/
+runs/
+local_eval/
+prh-proof/
+*.ckpt
+*.npy
